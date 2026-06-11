@@ -1,0 +1,144 @@
+/* Réinitialisation des styles de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333333; /* Gris foncé pour le texte */
+    min-height: 100vh;
+}
+
+/* Conteneur principal séparé en deux (Flexbox) */
+.container {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* --- SECTION GAUCHE --- */
+.left-section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.form-box {
+    width: 100%;
+    max-width: 450px;
+}
+
+h1 {
+    font-size: 2.2rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 40px;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* Style des champs de saisie (Inputs) */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 25px;
+}
+
+.input-group label {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 5px;
+}
+
+/* Uniquement la bordure inférieure */
+.input-group input {
+    border: none;
+    border-bottom: 1px solid #ccc;
+    padding: 8px 0;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+/* Couleur bleue lorsque le champ est actif/sélectionné */
+.input-group input:focus, .input-group.active-field input {
+    border-bottom: 2px solid #3a97ff; /* Bleu clair */
+}
+
+/* Case à cocher (Checkbox) */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.checkbox-group a {
+    color: #3a97ff; /* Bleu clair pour les liens */
+    text-decoration: none;
+}
+
+.checkbox-group a:hover {
+    text-decoration: underline;
+}
+
+/* Bouton Sign up en forme de pilule */
+.btn-signup {
+    background-color: #3a97ff; /* Bleu clair */
+    color: white;
+    border: none;
+    padding: 12px 35px;
+    font-size: 1rem;
+    border-radius: 50px; /* Style pilule */
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(58, 151, 255, 0.3); /* Ombre portée subtile */
+    transition: background-color 0.3s;
+}
+
+.btn-signup:hover {
+    background-color: #257edd;
+}
+
+/* --- SECTION DROITE (IMAGE) --- */
+.right-section {
+    flex: 1;
+    background-color: #f9f9f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.illustration-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Pour que l'image s'adapte correctement */
+}
+
+/* --- RESPONSIVE (Pour les téléphones et tablettes) --- */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column; /* Aligne les sections verticalement */
+    }
+    
+    .right-section {
+        display: none; /* Cache l'image sur petit écran pour privilégier le formulaire */
+    }
+    
+    .left-section {
+        padding: 20px;
+    }
+      }
+  
